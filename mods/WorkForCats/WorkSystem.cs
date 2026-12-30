@@ -88,7 +88,7 @@ internal sealed partial class WorkSystem : ITickSystem, ISnapshotSource, IStateH
         var lookup = _finder.Find(world, site, _rules, world.Characters.TryResolveNext(worker, out int slot) ? world.Characters.Cold(slot)?.Faction ?? -1 : -1);
         if (lookup.Eligible is null || site is null || !StationFull(site, worker)) return lookup;
 
-        return lookup with { Refusal = "Every station here is taken." };
+        return lookup with { Refusal = (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Все рабочие места заняты." : "Every station here is taken.") };
     }
 
     /// <summary>
@@ -136,7 +136,7 @@ internal sealed partial class WorkSystem : ITickSystem, ISnapshotSource, IStateH
         var lookup = Find(world, order.Site, order.Actor);
         if (lookup.Eligible is not { } place)
         {
-            world.Post(lookup.Refusal ?? "This building offers no employment.");
+            world.Post(lookup.Refusal ?? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "В этом здании нет работы." : "This building offers no employment."));
             return;
         }
 
@@ -145,7 +145,7 @@ internal sealed partial class WorkSystem : ITickSystem, ISnapshotSource, IStateH
         cold.Orders |= Simulation.Player.CharacterOrders.Jobs;
         _employees[order.Actor] = new Employee { Name = cold.Name, Site = order.Site };
         DecisionSystem.Request(cold);
-        world.Post($"{cold.Name} got a job at {place.Name}.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{cold.Name}: новое место работы — {place.Name}." : $"{cold.Name} got a job at {place.Name}."));
     }
 
     void Quit(World world, CharacterId actor)
@@ -157,7 +157,7 @@ internal sealed partial class WorkSystem : ITickSystem, ISnapshotSource, IStateH
         _employees.Remove(actor);
         ReleaseSlot(world, actor);
         DecisionSystem.Request(cold);
-        world.Post($"{cold.Name} quit the job.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{cold.Name} больше не работает." : $"{cold.Name} quit the job."));
     }
 
     /// <summary>
@@ -258,7 +258,7 @@ internal sealed partial class WorkSystem : ITickSystem, ISnapshotSource, IStateH
         employee.Hours = overshoot;
         if (world.Players.Of(cold.Faction) is not { } payee) return;
         payee.Money += cats;
-        world.Post($"{cold.Name} earned {cats} cats working at {place.Name}.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{cold.Name}: заработано {cats} катов. Место работы — {place.Name}." : $"{cold.Name} earned {cats} cats working at {place.Name}."));
     }
 
     /// <summary>

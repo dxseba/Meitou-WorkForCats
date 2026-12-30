@@ -53,13 +53,13 @@ internal sealed partial class WorkSystem
         });
         context.AddConsoleCommand("work-cats", "work-cats [hire|quit]", "Inspect a workplace or change the selected worker's job.", c =>
         {
-            if (c.Selected.Count == 0) return "Select a worker.";
+            if (c.Selected.Count == 0) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Выберите работника." : "Select a worker.");
             var id = c.Selected[0];
             var job = Current;
             if (c.Arguments.LastOrDefault() == "quit") c.Enqueue(new QuitOrder(id) { Tick = c.Tick });
             if (c.Arguments.LastOrDefault() == "hire" && job is { Refusal: null } && id == job.Worker)
                 c.Enqueue(new HireOrder(id, job.Site) { Tick = c.Tick });
-            return job?.ToString() ?? "Inspect a workplace.";
+            return job?.ToString() ?? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Осмотрите рабочее место." : "Inspect a workplace.");
         });
     }
 

@@ -16,4 +16,7 @@
   <ItemGroup>
     <Compile Include="../Multiplayer/PortNetwork.cs" Link="PortNetwork.cs" />
   </ItemGroup>
+  <ItemGroup>
+    <None Update="locale/ru_RU/LC_MESSAGES/MeitouRussian.po" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

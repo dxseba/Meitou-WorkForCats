@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Get a job"
+msgstr "Устроиться на работу"
+
+msgid "Quit job"
+msgstr "Уволиться"
+
+msgid " cats/hour"
+msgstr " катов/ч"
+
+msgid "/60 min"
+msgstr "/60 мин."
+
+msgid " (waiting)"
+msgstr " (ожидание)"
+
+msgid "Work for Cats - Get Hired at NPC Workbenches"
+msgstr "Работа для катов: найм в NPC Workbenches"
+
+msgid "Paid work"
+msgstr "Работа за плату"
+
+msgid "Show employment window"
+msgstr "Показать окно занятости"
+
+msgid "A window with Get a job / Quit job while a workplace is selected."
+msgstr "Окно с функцией «Получить работу» / «Бросить работу», когда выбрано рабочее место."
+
+msgid "Wage at skill 0"
+msgstr "Оплата при навыке 0"
+
+msgid "Whole cats per in-game hour of work at skill 0 (and below)."
+msgstr "Целые катов за игровой час работы при навыке 0 (и ниже)."
+
+msgid "Wage at skill 100"
+msgstr "Оплата при навыке 100"
+
+msgid "Whole cats per in-game hour of work at skill 100 (and above)."
+msgstr "Целые катов за игровой час работы при навыке 100 (и выше)."
+
+msgid "Allow own workplaces"
+msgstr "Разрешить собственные рабочие места"
+
+msgid "Also employ at your own workplaces: no relation progress and no relation bonus there."
+msgstr "Также нанимайте на свои рабочие места: никакого прогресса в отношениях и никаких бонусов в отношениях."
+
+msgid "Relations enabled"
+msgstr "Отношения позволили"
+
+msgid "Work hours raise the employer's relation. Off keeps the progress made so far."
+msgstr "Рабочие часы повышают отношения работодателя. Отключение сохраняет прогресс, достигнутый до сих пор."
+
+msgid "Relation hours"
+msgstr "Часы отношений"
+
+msgid "Combined work hours for one faction per relation gain."
+msgstr "Комбинированные рабочие часы для одной фракции на прирост отношения."
+
+msgid "Relation points"
+msgstr "Точки соприкосновения"
+
+msgid "Relation gained per interval, up to 100."
+msgstr "Связь набирала за интервал, до 100."
+
+msgid "Relation bonus enabled"
+msgstr "Реляционный бонус включен"
+
+msgid "Positive relations raise the wage."
+msgstr "Позитивные отношения повышают зарплату."
+
+msgid "Bonus % at relation 100"
+msgstr "Бонус % по отношению 100"
+
+msgid "Wage bonus at relation 100, scaled smoothly from 0 at relation 0."
+msgstr "Бонус заработной платы в отношении 100, плавно масштабируемый от 0 в отношении 0."
+
+
+msgid "Inspect a workplace or change the selected worker's job."
+msgstr "Осмотрите рабочее место или измените работу выбранного работника."
+
+msgid "Select a worker."
+msgstr "Выберите работника."
+
+msgid "Inspect a workplace."
+msgstr "Осмотрите рабочее место."
+
+msgid "Every station here is taken."
+msgstr "Каждая станция здесь занята."
+
+msgid "This building offers no employment."
+msgstr "Это здание не предлагает работу."
+
+msgid "This workplace belongs to another player faction."
+msgstr "Это рабочее место принадлежит другой фракции игроков."
+
+msgid "This building is not standing."
+msgstr "Это здание не стоит."
+
+msgid "This workplace offers no employment."
+msgstr "Это рабочее место не предлагает никакой работы."
+
+msgid "Natural deposits offer no employment."
+msgstr "Природные месторождения не дают работы."
+
+msgid "Fully automatic: it has no operator slots."
+msgstr "Полностью автоматический: у него нет слотов оператора."
+
+msgid "No work skill is used here."
+msgstr "Здесь не используются навыки работы."
+
+msgid "Nobody owns this workplace."
+msgstr "Никто не владеет этим рабочим местом."
+
+msgid "This is your own workplace."
+msgstr "Это ваше собственное рабочее место."

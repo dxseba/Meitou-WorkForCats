@@ -58,7 +58,7 @@ internal sealed class WorkJob(WorkSystem system) : IJobSource, ITaskHandler
         {
             employee.Fails = 0;
             employee.RetryTick = world.Tick + (long)(RetrySeconds / world.TickSeconds);
-            world.Post($"{cold.Name} cannot reach {place.Name}.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{cold.Name} не может добраться до места работы ({place.Name})." : $"{cold.Name} cannot reach {place.Name}."));
             return;
         }
 

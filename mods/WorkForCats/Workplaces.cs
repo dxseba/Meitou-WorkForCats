@@ -73,15 +73,15 @@ internal sealed class WorkplaceFinder(PopulationData data)
 
     static string? Refusal(MachineData machine, Found found, bool own, WorkRules rules)
     {
-        if (!found.Standing) return "This building is not standing.";
-        if (Unsupported.Contains(found.Record)) return "This workplace offers no employment.";
-        if (machine.Function == MachineData.NaturalMineFunction) return "Natural deposits offer no employment.";
-        if (machine.IsAutomatic) return "Fully automatic: it has no operator slots.";
+        if (!found.Standing) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Здание разрушено." : "This building is not standing.");
+        if (Unsupported.Contains(found.Record)) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Здесь нельзя устроиться на работу." : "This workplace offers no employment.");
+        if (machine.Function == MachineData.NaturalMineFunction) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "На природных месторождениях нельзя наняться на работу." : "Natural deposits offer no employment.");
+        if (machine.IsAutomatic) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Полностью автоматизировано. Операторы не нужны." : "Fully automatic: it has no operator slots.");
         if (machine.Stat <= 0 || machine.Function == MachineData.TrainingFunction || machine.Stat == (int)StatsEnumerated.Turrets)
-            return "No work skill is used here.";
+            return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Здесь не используются рабочие навыки." : "No work skill is used here.");
 
-        if (found.Owner < 0) return "Nobody owns this workplace.";
-        if (own && !rules.AllowOwn) return "This is your own workplace.";
+        if (found.Owner < 0) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "У этого рабочего места нет владельца." : "Nobody owns this workplace.");
+        if (own && !rules.AllowOwn) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Это ваше рабочее место." : "This is your own workplace.");
         return null;
     }
 
