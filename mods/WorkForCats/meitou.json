@@ -1,0 +1,10 @@
+{
+  "id": "dxseba.workforcats",
+  "apiVersion": 9,
+  "assemblies": [
+    "WorkForCats.dll"
+  ],
+  "entry": "Meitou.WorkForCats.WorkForCatsMod",
+  "gameVersion": ">=0.46.2",
+  "version": "1.1.0"
+}
